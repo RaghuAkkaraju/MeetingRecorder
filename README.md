@@ -1,4 +1,4 @@
-# 🎙️ CallRecorder
+# 🎙️ Meeting Recorder
 
 A modern, browser-based call and meeting recording application for macOS. Record Zoom meetings, Microsoft Teams calls, and any browser-based video conferences with system audio and microphone support.
 
