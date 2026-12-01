@@ -79,10 +79,10 @@ A modern, browser-based call and meeting recording application for macOS. Record
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/callrecorder.git
+git clone https://github.com/RaghuAkkaraju/meetingrecorder.git
 
 # Navigate to the project directory
-cd callrecorder
+cd meetingrecorder
 
 # Install dependencies
 npm install
@@ -119,7 +119,7 @@ npm run typecheck
 ### Recording a Zoom Meeting (Browser)
 
 1. Open Zoom in your browser (Chrome recommended)
-2. Open CallRecorder in a separate tab
+2. Open meetingrecorder in a separate tab
 3. Click **"Start Recording"**
 4. In the browser's share dialog:
    - Select **"Chrome Tab"** or **"Entire Screen"**
